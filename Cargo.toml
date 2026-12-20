@@ -1,0 +1,12 @@
+[package]
+name = "gdpr-account-deletion"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "gdpr_account_deletion"
+path = "src/lib.rs"
+
+[[bin]]
+name = "account-delete"
+path = "src/main.rs"
